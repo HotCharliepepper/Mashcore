@@ -368,10 +368,10 @@
         "assets/wordmark-crescendo-header-desktop-CksUKTj1.svg": "9987bef4af24c94006314759e167ac5be525ac675748ae0bda345da33585b983",
         "contact/index.html": "76ee416d7b890bed2f97288a5adbee93b00a29264d773461ca677cfa8a0020eb",
         "explore/index.html": "7295f9347a8235bb647cf64abae3a0aa0e45398adc7e7c1f41d76477a7b7fa5f",
-        "index.html": "9d1908c93611d6b04d9a2ff9217ace227d0483aed21d9f4bde0da794239a323c",
+        "index.html": "e8e6a853dd942e952b84dc2605b92b5ca4d5fecdbeac48674a6dcc4135e7aab3",
         "market-notes/index.html": "8d3fa3f742dd70e178464e2b1c3b98590890a2d43d08c695c0c66e722e6358f6",
         "mashcore-profile.jpg": "757c6fa94ced1ff7201543f7cdc13fbcf94edf3969187f356c26c9c456cc6cf7",
-        "mobile/index.html": "88ff4e62d9ed821c4dd067905f6ef2bec790528e93a5da644494a0155f03300e",
+        "mobile/index.html": "af2a756a94f9e16e6e5063a208ee1c967ea74ff65974740676093451ac78852f",
         "policies/refund/index.html": "b947304ecef56042c89271444fd037d7e5994f4c7b4b5f08834df6a6ab92bb6a",
         "research/archive/index.html": "ff2b84815bef53dd9c989820e6b343a7b65d36c1a984ef223fe7a516ea3f5f62",
         "research/chore-to-play/index.html": "e335e44cc64c7eec5145eb2cce0136cd5236d84f2daeac9b565077e71a90d313",
@@ -388,7 +388,7 @@
         "work/index.html": "2b9786178c69af6352fc96ed258e1756d93f3b8af5233982d9a2ce30dfdaede2",
         "work/weplace/index.html": "50c6e031f63d55d7d493bdbdebbfb6daacc1bc7ce2726d4cb408b1a93a45a186"
       },
-      "tree_sha256": "3b0cd764566220dad77a7309b5d91463fc74b63258ee2c7726362539fc1f5579"
+      "tree_sha256": "e652bdd156ba78538a2eae6f2f6efc73626493bd9663b3563e9da17fa1038d43"
     },
     "deploy-preview": {
       "files": {
@@ -757,10 +757,10 @@
         "assets/wordmark-crescendo-header-desktop-CksUKTj1.svg": "9987bef4af24c94006314759e167ac5be525ac675748ae0bda345da33585b983",
         "contact/index.html": "76ee416d7b890bed2f97288a5adbee93b00a29264d773461ca677cfa8a0020eb",
         "explore/index.html": "7295f9347a8235bb647cf64abae3a0aa0e45398adc7e7c1f41d76477a7b7fa5f",
-        "index.html": "9d1908c93611d6b04d9a2ff9217ace227d0483aed21d9f4bde0da794239a323c",
+        "index.html": "e8e6a853dd942e952b84dc2605b92b5ca4d5fecdbeac48674a6dcc4135e7aab3",
         "market-notes/index.html": "8d3fa3f742dd70e178464e2b1c3b98590890a2d43d08c695c0c66e722e6358f6",
         "mashcore-profile.jpg": "757c6fa94ced1ff7201543f7cdc13fbcf94edf3969187f356c26c9c456cc6cf7",
-        "mobile/index.html": "88ff4e62d9ed821c4dd067905f6ef2bec790528e93a5da644494a0155f03300e",
+        "mobile/index.html": "af2a756a94f9e16e6e5063a208ee1c967ea74ff65974740676093451ac78852f",
         "policies/refund/index.html": "b947304ecef56042c89271444fd037d7e5994f4c7b4b5f08834df6a6ab92bb6a",
         "research/archive/index.html": "ff2b84815bef53dd9c989820e6b343a7b65d36c1a984ef223fe7a516ea3f5f62",
         "research/chore-to-play/index.html": "e335e44cc64c7eec5145eb2cce0136cd5236d84f2daeac9b565077e71a90d313",
@@ -777,7 +777,7 @@
         "work/index.html": "2b9786178c69af6352fc96ed258e1756d93f3b8af5233982d9a2ce30dfdaede2",
         "work/weplace/index.html": "50c6e031f63d55d7d493bdbdebbfb6daacc1bc7ce2726d4cb408b1a93a45a186"
       },
-      "tree_sha256": "3b0cd764566220dad77a7309b5d91463fc74b63258ee2c7726362539fc1f5579"
+      "tree_sha256": "e652bdd156ba78538a2eae6f2f6efc73626493bd9663b3563e9da17fa1038d43"
     },
     "production": {
       "files": {
@@ -1146,10 +1146,10 @@
         "assets/wordmark-crescendo-header-desktop-CksUKTj1.svg": "9987bef4af24c94006314759e167ac5be525ac675748ae0bda345da33585b983",
         "contact/index.html": "f337bcc516d6666748b1df535e6865a4cbfe181118fd14b5c390f230115d7053",
         "explore/index.html": "e7bbb989fc7587a1d7d8ee08c218d1ec9ddcc06f911627998d81f3fabd027fa8",
-        "index.html": "52f2381d771e21988cb0c1ba451bc523e2ed37de9b067cb3d6fc5d2ad77a67d5",
+        "index.html": "7d3aefe5d6535a3dfe0a71f508962e8960de9bb3d427040438845580a36cc7bd",
         "market-notes/index.html": "2a974df945dca765de1fdacbcb6649e5e171efa02d00020632d71bde9492193f",
         "mashcore-profile.jpg": "757c6fa94ced1ff7201543f7cdc13fbcf94edf3969187f356c26c9c456cc6cf7",
-        "mobile/index.html": "b4f2f83cbcf7f899e2347f925c2c56439d9d37a2de74cbdfc1fc8baa358d602a",
+        "mobile/index.html": "fef84223e4438124b979f37ad707278b907e901527674bac87a8df1e4253f2e9",
         "policies/refund/index.html": "24ec4e81c35bcce5320727ad945a6317f4717fb405df8449b613c3027826ab19",
         "research/archive/index.html": "9faacd15e5b7c8022bbe07bcda9c2355f024e94cee435c48696813d29112430e",
         "research/chore-to-play/index.html": "447fe733a93d3b4ab72b8c2dc838f63ac92ea88014d24bc846985830a6601c1f",
@@ -1166,7 +1166,7 @@
         "work/index.html": "79e88d1c77a882464352700c9cd570c38e5ac30299f7a4d42fe000e5cde3b4c6",
         "work/weplace/index.html": "cbcc613ac49b8cf268933e6fe3ab3446e189ab38323260af8d3dabf8bf36cf1b"
       },
-      "tree_sha256": "ad2dc46ba25d965c8488661641aa7633d0c9409d44eec5e2e22bf870122df1f6"
+      "tree_sha256": "61ae2f95fa7419c7d2d64c3153eb85664cdb5fb0afd1af3cc08c82334544bf36"
     }
   },
   "identity": "Git commit binds this lock and public source; no circular commit hash is embedded in public files.",
@@ -1538,10 +1538,10 @@
       "assets/wordmark-crescendo-header-desktop-CksUKTj1.svg": "9987bef4af24c94006314759e167ac5be525ac675748ae0bda345da33585b983",
       "contact/index.html": "f337bcc516d6666748b1df535e6865a4cbfe181118fd14b5c390f230115d7053",
       "explore/index.html": "e7bbb989fc7587a1d7d8ee08c218d1ec9ddcc06f911627998d81f3fabd027fa8",
-      "index.html": "52f2381d771e21988cb0c1ba451bc523e2ed37de9b067cb3d6fc5d2ad77a67d5",
+      "index.html": "7d3aefe5d6535a3dfe0a71f508962e8960de9bb3d427040438845580a36cc7bd",
       "market-notes/index.html": "2a974df945dca765de1fdacbcb6649e5e171efa02d00020632d71bde9492193f",
       "mashcore-profile.jpg": "757c6fa94ced1ff7201543f7cdc13fbcf94edf3969187f356c26c9c456cc6cf7",
-      "mobile/index.html": "b4f2f83cbcf7f899e2347f925c2c56439d9d37a2de74cbdfc1fc8baa358d602a",
+      "mobile/index.html": "fef84223e4438124b979f37ad707278b907e901527674bac87a8df1e4253f2e9",
       "policies/refund/index.html": "24ec4e81c35bcce5320727ad945a6317f4717fb405df8449b613c3027826ab19",
       "research/archive/index.html": "9faacd15e5b7c8022bbe07bcda9c2355f024e94cee435c48696813d29112430e",
       "research/chore-to-play/index.html": "447fe733a93d3b4ab72b8c2dc838f63ac92ea88014d24bc846985830a6601c1f",
@@ -1558,6 +1558,6 @@
       "work/index.html": "79e88d1c77a882464352700c9cd570c38e5ac30299f7a4d42fe000e5cde3b4c6",
       "work/weplace/index.html": "cbcc613ac49b8cf268933e6fe3ab3446e189ab38323260af8d3dabf8bf36cf1b"
     },
-    "tree_sha256": "94f1e48668b86aa2e2d5d3081aa5b85bf57285b1d8251a322c3a17193fc2903f"
+    "tree_sha256": "203350a6f3529e926b83ebe348892939da5314063c2edd2b5b961afffab64754"
   }
 }
